@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Inventaris Gudang</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Data Inventaris Gudang</h1>
+
+  <div class="ringkasan">
+    <div><b id="jumlah"></b>barang</div>
+    <div><b id="totalIn"></b>stok masuk</div>
+    <div><b id="totalOut"></b>stok keluar</div>
+    <div><b id="totalAkhir"></b>stok akhir</div>
+  </div>
+
+  <div class="alat">
+    <input type="text" id="cari" placeholder="Cari nama atau kode...">
+    <select id="pilih"></select>
+  </div>
+
+  <div class="kotak">
+    <table>
+      <thead>
+        <tr>
+          <th>Kode</th>
+          <th>Nama Barang</th>
+          <th>Kategori</th>
+          <th>Stok In</th>
+          <th>Stok Out</th>
+          <th>Keterangan</th>
+          <th>Stok Akhir</th>
+        </tr>
+      </thead>
+      <tbody id="isi"></tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

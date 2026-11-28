@@ -1,0 +1,113 @@
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  color: #1b2a49;
+  padding: 24px;
+  background-color: #eaf1f8;
+  background-image:
+    linear-gradient(#d5e1ee 1px, transparent 1px),
+    linear-gradient(90deg, #d5e1ee 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+h1 {
+  display: inline-block;
+  background: #1b2a49;
+  color: white;
+  font-size: 28px;
+  padding: 10px 20px;
+  transform: rotate(-1deg);
+}
+
+.ringkasan {
+  display: grid;
+  grid-template-columns: repeat( auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.ringkasan div {
+  background: white;
+  border: 2px solid #1b2a49;
+  padding: 12px 16px;
+  box-shadow: 4px 4px 0 #1b2a49;
+}
+
+.ringkasan b {
+  display: block;
+  font-size: 28px;
+  color: #d64550;
+}
+
+.alat {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+input, select {
+  padding: 12px;
+  font-size: 15px;
+  background: white;
+  border: 2px solid #1b2a49;
+  border-radius: 6px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+.kotak {
+  max-height: 460px;
+  overflow: auto;
+  background: white;
+  border: 2px solid #1b2a49;
+}
+
+table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #1b2a49;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+td {
+  padding: 12px 14px;
+  border-bottom: 1px dashed #b9c7da;
+}
+
+th:nth-child(n+4),
+td:nth-child(n+4) {
+  text-align: center;
+}
+
+td:last-child {
+  font-weight: bold;
+}
+
+tr:hover td {
+  background: #fff6d6;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 2px solid;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  transform: rotate(-3deg);
+}
+
+.Terjual { color: #1f7a4d; }
+.Refund  { color: #b7791f; }
+.Reject  { color: #d64550; }
